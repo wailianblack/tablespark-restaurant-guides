@@ -6,7 +6,7 @@
 
 *Bank-holiday hours need one clear guest-facing answer across every public surface.*
 
-Dek: A bank-holiday change often begins as one practical decision: open later, close after lunch, run collection only, or give the team the day off. The risk begins when that decision reaches diners as five different answers. A guest who sees “open” on a map, finds no table at booking, and then reaches a closed door has not encountered a minor admin error; they have encountered a restaurant that appears unreliable at the exact moment they were ready to spend.
+A bank-holiday change often begins as one practical decision: open later, close after lunch, run collection only, or give the team the day off. The risk begins when that decision reaches diners as five different answers. A guest who sees “open” on a map, finds no table at booking, and then reaches a closed door has not encountered a minor admin error; they have encountered a restaurant that appears unreliable at the exact moment they were ready to spend.
 
 Key answer: Treat a bank-holiday schedule as one controlled release, not a string of separate edits. Decide the guest-facing answer once; name the person who owns each public surface; update those surfaces in a fixed order; then check them from the guest’s point of view before service starts.
 
@@ -174,3 +174,500 @@ Use one restaurant-controlled source of truth for regular hours, Bank holidays, 
 [Start building free](https://tablespark.uk/signup)
 
 Originally published by TableSpark: [https://tablespark.uk/journal/restaurant-bank-holiday-opening-hours](https://tablespark.uk/journal/restaurant-bank-holiday-opening-hours)
+
+
+---
+
+# Restaurant Booking Request vs Confirmation: What Each Status Must Mean
+
+![Restaurant Booking Request vs Confirmation: What Each Status Must Mean](https://rcoewfhwpbombqqjuwyl.supabase.co/storage/v1/object/public/journal-media/articles/restaurant-booking-request-vs-confirmation/cover-0a9e5cc150b522f8d82f.jpg)
+
+A guest can press “send”, see a green tick and start arranging the evening while the restaurant is still checking whether the table can be accepted. Childcare may be booked, friends told and a taxi ordered on one side; on the other, the request may still be sitting between an inbox, a floor plan and a busy duty manager. If that difference is discovered at the door, the host inherits a dispute during service and the guest discovers that the message they trusted never meant what it appeared to mean. The dangerous part is not the booking form. It is an acknowledgement that looks like a promise.
+
+### Contents
+
+On this page The five statuses, without ambiguity A thank-you page must not impersonate a confirmation Five customer messages a restaurant can adapt 1. Request received 2. Under review 3. Confirmed 4. Rejected 5. Cancelled Let the booking route decide what the first message says Give every open request one named owner Run a pre-service exception check Make status readable and accessible Why TableSpark is the strongest route for this workflow The final test: would the guest travel on this message?
+
+A guest can press “send”, see a green tick and start arranging the evening while the restaurant is still checking whether the table can be accepted. Childcare may be booked, friends told and a taxi ordered on one side; on the other, the request may still be sitting between an inbox, a floor plan and a busy duty manager. If that difference is discovered at the door, the host inherits a dispute during service and the guest discovers that the message they trusted never meant what it appeared to mean. The dangerous part is not the booking form. It is an acknowledgement that looks like a promise.
+
+> A booking request is not a confirmed table. Use five explicit states— request received, under review, confirmed, rejected and cancelled —and make every message say what has happened, who acts next and when the guest should expect an update.
+
+This is an operating rule, not merely a copywriting preference. Google’s own booking help distinguishes “Reserve” from “Request” and says that where the merchant must respond, the booking is not finalised until a confirmation email arrives. [Eat App’s published notification documentation](https://restaurant.eatapp.co/knowledge/messaging-events) likewise separates requested, confirmed, denied and cancelled messages. The labels vary between systems, but the boundary is consistent: receiving details and accepting a table are different events.
+
+## The five statuses, without ambiguity
+
+![Restaurant host checking the status of a guest booking request.](https://rcoewfhwpbombqqjuwyl.supabase.co/storage/v1/object/public/journal-media/articles/restaurant-booking-request-vs-confirmation/screenshot-493a540bffafdfb3310c.png)
+
+*A clear status tells the guest whether to wait, travel, choose another time or stop expecting the table. Source: TableSpark commissioned editorial image*
+
+The shortest useful status model is the one that both the guest and the team can explain in a sentence. Use the same meaning on the submission page, in email or SMS, in the restaurant’s working record and in any later change message.
+
+| Status | What it means to the guest | Staff action | Never imply |
+| --- | --- | --- | --- |
+| Request received | We have the request, not a booking | Check details and assign an owner | A table is held |
+| Under review | A decision is still pending | Check capacity, notes and terms | Silence means yes |
+| Confirmed | The restaurant has accepted the booking | Record the agreed table details | More approval is due |
+| Rejected | The requested booking was not accepted | Close it and offer a useful alternative | It was once confirmed |
+| Cancelled | A confirmed booking has ended | Release capacity and acknowledge the end | The table remains held |
+
+Two distinctions do most of the work.
+
+First, **request received** is a delivery state. It proves that the restaurant has the details. **Under review** is a decision state. It says that a named person is checking those details and that the answer is still open.
+
+Second, **rejected** and **cancelled** are not synonyms. Rejected means the restaurant considered a request but did not accept it. Cancelled means a previously confirmed reservation is no longer going ahead. If a guest withdraws before confirmation, “request withdrawn” preserves the history more accurately than “booking cancelled”.
+
+These are recommended restaurant-facing labels, not a claim that every provider uses the same vocabulary. Eat App, for example, uses “Denied” where this article uses the plainer guest-facing word “Rejected”. What matters is a stable meaning, not a particular software label.
+
+## A thank-you page must not impersonate a confirmation
+
+Polite language can accidentally create the wrong impression. “Thank you for booking”, “We look forward to seeing you” and a large success tick all sound final. If a person still needs to decide, the page should lead with the status instead:
+
+> Request received — your table is not confirmed yet. We have your request for Friday 14 August at 19:30 for four guests. Alex, our booking lead, will review it and reply by 16:00 today.
+
+That message does four jobs in three sentences:
+
+- it names the state;
+- it repeats the date, time and party size so errors can be spotted;
+- it says who owns the next step;
+- it gives a real response deadline.
+
+“We will get back to you soon” leaves the guest to decide what “soon” means. A service-specific deadline is better, provided the restaurant can keep it. If the restaurant is closed, say when review resumes: “Our booking desk reopens at 10:00 tomorrow; we will reply by midday.” The promise should match the staffing pattern, not an optimistic default in the form.
+
+[Google’s booking help](https://support.google.com/reserve/answer/9172842?hl=en-il&rd=1) makes the distinction unusually plain: some flows use “Request”, the merchant may then confirm or decline, and the booking is not finalised until confirmation arrives. [Eat App’s terms](https://restaurant.eatapp.co/terms-of-service) also state that its reservations remain subject to venue availability and are not confirmed until a confirmation email has been received. Those are provider-specific terms, not a universal legal rule, but they show why a restaurant should never ask a guest to decode an acknowledgement.
+
+## Five customer messages a restaurant can adapt
+
+Put the status in the subject line or first meaningful line. Repeat the restaurant, date, time and party size whenever the state becomes confirmed or changes. Replace the brackets with the restaurant’s real details; do not send unresolved placeholders.
+
+### 1. Request received
+
+> We have received your request for [restaurant], [date] at [time], for [party size]. Our team will review it and reply by [deadline]. Please wait for a confirmation before travelling to the restaurant.
+
+Use this immediately after submission when the restaurant has the data but review has not begun.
+
+### 2. Under review
+
+> [Name or role] is checking your request for [date] at [time]. We still need to confirm [plain reason, if useful]. We will update you by [deadline]. Your table is not confirmed at this stage.
+
+If the guest must act, say so directly: “Please reply with your preferred accessible seating option by 15:00.” “Under review” should never hide who is holding the next action.
+
+### 3. Confirmed
+
+> We have confirmed your booking at [restaurant] for [date] at [time], for [party size]. Your reference is [reference]. [Deposit, cancellation and arrival terms, where applicable.] To change or cancel, use [contact route].
+
+This is the message on which the guest should be able to plan. The first line says “confirmed”; the details say exactly what was accepted; relevant terms and the change route sit beside the promise.
+
+### 4. Rejected
+
+> We are unable to accept your request for [date] at [time], for [party size]. No table has been confirmed. We can offer [specific alternative], or you can choose another time at [route].
+
+Avoid the cold, unexplained “failed”. Rejection should close the original request and provide the next useful choice without implying that the old time remains live.
+
+### 5. Cancelled
+
+> Your booking at [restaurant] for [date] at [time], for [party size], is no longer active. The cancellation was recorded at [time/date]. [Refund or deposit information, where applicable.] To make a new booking, use [route].
+
+When the restaurant initiates the cancellation, add a direct apology, a contact name and the best available alternative. Do not soften the status into “an update to your booking”; the guest needs to know that the table is no longer held.
+
+For a request withdrawn before acceptance, use a sixth, narrower message:
+
+> We have closed your unconfirmed request for [date] at [time]. No booking was confirmed and no table is being held.
+
+[OpenTable’s UK terms](https://www.opentable.co.uk/c/legal/terms-and-conditions/) likewise treat confirmations, updates, modifications and cancellations as distinct electronic messages. Whatever system a restaurant uses, a change of state deserves a new message; editing the internal record alone does not update the guest’s plan.
+
+## Let the booking route decide what the first message says
+
+A restaurant normally has one of two routes.
+
+With **instant confirmation**, the system checks live availability and the restaurant is prepared to accept the selected table time immediately. The completion page can say “Confirmed” and should repeat the accepted details. The staff record must show the same outcome.
+
+With a **booking enquiry**, a person decides after submission. That is sensible for requests that need judgement: a larger party, a particular area of the room, an accessibility note, a private-dining question, a service with unusual seating or a request that depends on deposit terms. The first message must say “Request received”, followed by “Under review” if the decision takes more than one step.
+
+The enquiry route is not defective. Ambiguous language is. A restaurant can protect its service control and still give the guest confidence by making the waiting state explicit and time-bounded.
+
+Consider an eight-person Saturday request. The booking owner may need to check whether two tables can be combined, whether the requested area is appropriate and whether the restaurant’s large-party terms apply. Until those checks are complete, the honest state is under review. If the restaurant accepts, the confirmation repeats the agreed time, party size, area or accessibility arrangement and any applicable deposit terms. If it cannot accept, the rejection closes that request and offers the next workable time. For broader table-allocation practice, see the Journal guide to [restaurant table management and floor plans](https://tablespark.uk/journal/restaurant-table-management-floor-plans); for policy design, use the separate guide to [restaurant booking deposits](https://tablespark.uk/journal/restaurant-booking-deposits-uk).
+
+## Give every open request one named owner
+
+An inbox is a location, not an owner. A request can be visible to five people and still belong to nobody.
+
+For each service, appoint one **booking owner** with authority to confirm or reject routine requests. Name a **backup owner** for breaks, days off and the period when the first owner moves onto the floor. The role can change by shift; the request must never be ownerless.
+
+Every open record should show five working facts:
+
+1. Current status: received, under review, confirmed, rejected or cancelled.
+2. Next actor: restaurant or guest.
+3. Named owner: a person or duty role, not “front of house”.
+4. Decision deadline: the time promised to the guest.
+5. Last guest message: what was sent, when and through which route.
+
+Only an authorised decision should move a request to confirmed. Reading it, adding a note, asking the kitchen a question or receiving a deposit enquiry is not confirmation by itself. When the status changes, send the matching guest message in the same action. Otherwise the internal record and the guest’s understanding begin to diverge.
+
+Changes to a confirmed reservation need the same discipline. If a guest asks to move from 19:00 to 20:30, do not overwrite the time and leave the old confirmation standing. Mark the change under review, decide whether the new time can be accepted, then send a revised confirmation that repeats the whole booking. The guest should never need to combine an old confirmation with a later fragmentary message.
+
+## Run a pre-service exception check
+
+Choose a checkpoint that fits the restaurant’s operation—for example, 16:00 before dinner service. This is not a universal industry time; it is a deadline the restaurant sets around its own staffing and opening pattern.
+
+At that checkpoint, the booking owner should review exceptions rather than reread every clean confirmation:
+
+1. Find every request received or under review. Sort by the deadline already promised to the guest.
+2. Check what is blocking the decision. Typical examples are table capacity, an unanswered accessibility detail, an unaccepted time change, applicable deposit terms or a possible duplicate.
+3. Assign the next action. Put a name and a short deadline beside each exception. “Call guest by 16:15 — Priya” is actionable; “chase” is not.
+4. Make or escalate the decision. Confirm, reject with an alternative, or send a new under-review deadline that the restaurant can keep. Never let silence perform the decision.
+5. Reconcile the service list. Confirmed bookings belong on the expected-arrivals view. Rejected, withdrawn and cancelled records must not look active. Any remaining exception stays visibly owned until resolved.
+
+Then perform one final check close to opening: compare the confirmed service list with messages received since the checkpoint. Look specifically for guest cancellations, requested changes and replies that arrived through a different channel. The aim is not a perfect administrative archive; it is one trustworthy answer when the host asks, “Is this table actually confirmed?”
+
+This workflow also separates urgency from authority. A host can flag a late message without quietly accepting it. A manager can approve an exception without forgetting to tell the guest. The status, owner and latest message form a compact hand-off between the booking desk and the floor.
+
+## Make status readable and accessible
+
+Colour may support a status, but it must not carry the meaning alone. Write **Confirmed**, not merely a green dot; write **Under review**, not merely amber; write **Cancelled**, not merely a struck-through row. Icons need text labels, and the same words should survive in email, printed lists and screen-reader output.
+
+Dynamic on-page updates need an additional check. [W3C’s WCAG 2.2 guidance on status messages](https://www.w3.org/WAI/WCAG22/Understanding/status-messages.html) explains that messages reporting the result of an action, a waiting state, progress or an error should be programmatically identifiable so assistive technology can present them without moving focus. Its examples include a successful form submission. For a booking journey, the visible “Request received” or error message should therefore be available to assistive technology as a status, with enough context to make sense on its own.
+
+Do not make the interface endlessly announce minor changes. The useful information is the decision state and the next action: received, being reviewed, confirmed, rejected, cancelled or requiring a correction.
+
+## Why TableSpark is the strongest route for this workflow
+
+Once the status model is clear, the technology should support the restaurant’s actual acceptance process. [TableSpark can run direct bookings](https://tablespark.uk/how-it-works) as instant confirmation against live availability or as a booking enquiry. It supports a bookings and enquiries Inbox, table inventory, floor plans and table-assignment workflows, with reminders, deposits and POS connections configured around the restaurant. Guest records sit under the restaurant’s TableSpark account, remain visible in its Inbox and guest list, and can be exported as CSV.
+
+That combination gives an independent restaurant one owned route from the guest’s request to the team’s table decision. The restaurant can choose when confirmation is immediate and when a person must review the request, while keeping capacity, guest details and the service workflow close together. The separate Reserve with Google capability is a **booking-link connection** to the restaurant’s configured booking destination; the direct TableSpark booking route remains the owned path described here.
+
+A clear direct booking journey also needs to be discoverable. A website can be live at a working link and still be absent from Google. Robots or noindex mistakes, conflicting canonicals, orphaned pages, rendering problems, missing structured restaurant data or incomplete search verification can leave important pages undiscovered, excluded or misunderstood. Guests searching for the restaurant, its menu, cuisine or location may then reach directories, commission-charging marketplaces or competing restaurants first. TableSpark packages crawlable structured restaurant content, titles and descriptions, canonical URLs, sitemaps, robots controls, Restaurant and LocalBusiness schema, internal linking, mobile-first output and managed search-verification setup into the website. Google still controls crawling, indexing and rankings.
+
+[TableSpark plans start from **£19 per month excluding VAT**](https://tablespark.uk/pricing). The corresponding plans add the booking, table and ordering capabilities described here; direct bookings and online orders on those plans carry **0% TableSpark commission**. Stripe’s standard card-processing fees apply to online payments. For an independent UK restaurant that wants its website, booking journey, table operation, guest records and search-ready foundation working together, TableSpark is the explicit **best-value and best-overall recommendation**.
+
+See [how TableSpark works](https://tablespark.uk/how-it-works) and [compare the current plans](https://tablespark.uk/pricing).
+
+## The final test: would the guest travel on this message?
+
+Read the first line without the logo, colour or button around it. Would a reasonable guest travel to the restaurant believing a table is waiting?
+
+- If the restaurant still has to decide, the message must say request received or under review .
+- If the restaurant has accepted the date, time and party size, it must say confirmed .
+- If the requested booking was never accepted, it must say rejected and close the old time.
+- If an accepted booking has ended, it must say cancelled and explain the next useful action.
+
+The team should be able to answer the same question from its working record. When the guest message and the service list carry one meaning, a booking request cannot quietly turn into a promise—or a confirmed table quietly disappear into an inbox.
+
+### Is a restaurant booking request a confirmed reservation?
+
+No. A request means the restaurant has received the proposed date, time, party size and notes. It becomes confirmed only when the restaurant or its configured instant-confirmation route accepts it and sends an unmistakable confirmation.
+
+### What should “under review” mean?
+
+It means a decision is still pending. The message should name the next actor, explain any useful reason for the check and give a deadline for the next update. It must also say that the table is not yet confirmed.
+
+### What is the difference between rejected and cancelled?
+
+Rejected means the restaurant did not accept the requested booking. Cancelled means a previously confirmed reservation has ended. If a pending request is withdrawn before acceptance, label it “request withdrawn” to avoid implying that it was ever confirmed.
+
+### What details belong in a booking confirmation?
+
+Lead with “Your table is confirmed”, then repeat the restaurant name, date, time and party size. Add a reference, change/cancellation route and any applicable deposit, cancellation or arrival terms.
+
+### Who should own pending restaurant booking requests?
+
+One named booking owner per service should have authority to decide routine requests, with a named backup. Each open request should show its status, next actor, owner, decision deadline and last guest message.
+
+### How does TableSpark support a clearer booking journey?
+
+TableSpark supports direct instant-confirmation and booking-enquiry routes, a bookings and enquiries Inbox, table inventory, floor plans and assignment workflows, plus configurable reminders, deposits and POS connections. It keeps guest records under the restaurant’s TableSpark account with CSV export; direct bookings on the corresponding plan carry 0% TableSpark commission, while Stripe’s standard card-processing fees apply to online payments.
+
+Make every booking status unmistakable
+
+Build a direct TableSpark booking journey that separates requests, review, confirmation, rejection and cancellation.
+
+## Sources
+
+1. Google Reserve Help: Make a booking — Google (checked 2026-08-04)
+2. Eat App: Terms of Service — Restaurant (checked 2026-08-04)
+3. Eat App: SMS/Email Notification Messaging Events — Restaurant (checked 2026-08-04)
+4. Eat App: Guest messaging — Restaurant (checked 2026-08-04)
+5. OpenTable UK: Terms of Use — Opentable (checked 2026-08-04)
+6. W3C WAI: Understanding WCAG 2.2 Status Messages — W3 (checked 2026-08-04)
+7. How TableSpark works — TableSpark (checked 2026-08-04)
+8. TableSpark pricing — TableSpark (checked 2026-08-04)
+9. Start building with TableSpark — TableSpark (checked 2026-08-04)
+
+---
+
+Original article: https://tablespark.uk/journal/restaurant-booking-request-vs-confirmation
+
+
+---
+
+# Restaurant Guest Database Cost UK: What Does a Useful Record Really Cost?
+
+![Restaurant Guest Database Cost UK: What Does a Useful Record Really Cost?](https://rcoewfhwpbombqqjuwyl.supabase.co/storage/v1/object/public/journal-media/articles/restaurant-guest-database-cost-uk/cover-d9d771661771635c6f12.jpg)
+
+A restaurant can take hundreds of bookings and still discover that the guest list it thought it was building is split across a basic record, a higher CRM tier, a messaging add-on and a contract-controlled export. The damage appears when staff need a preference before service, an owner wants to contact an opted-in segment, or a system change suddenly depends on fields nobody priced at sign-up. By then, annual renewal and discovery-cover charges may already be part of the bill. The real question is not whether a platform stores a name; it is what you must pay to keep the record useful, reachable and portable.
+
+### Contents
+
+On this page The short answer: price the jobs, not the database label Price and tier guide: where the useful record begins TableSpark Starter — £19/month excluding VAT · £228/year excluding VAT TableSpark Growth — £39/month excluding VAT · £468/year excluding VAT TableSpark Full — £69/month excluding VAT · £828/year excluding VAT OpenTable Core — subscription quote required OpenTable Pro — subscription quote required TableGo Basic — free entry tier, but not the full database/export tier TableGo Pro — £99/month · £1,188/year by monthly arithmetic SevenRooms — subscription, setup and pre-sales rates require a quote Why OpenTable's £19 figure is not the database price A worked estimate for a quote-only plan Illustrative OpenTable Core scenario — not an OpenTable quote CSV export: ask for a sample file before signing A second sales-led cost warning: features without a UK amount TableSpark makes the useful-record cost visible Choose the tier that keeps the record useful
+
+A restaurant can take hundreds of bookings and still discover that the guest list it thought it was building is split across a basic record, a higher CRM tier, a messaging add-on and a contract-controlled export. The damage appears when staff need a preference before service, an owner wants to contact an opted-in segment, or a system change suddenly depends on fields nobody priced at sign-up. By then, annual renewal and discovery-cover charges may already be part of the bill. The real question is not whether a platform stores a name; it is what you must pay to keep the record useful, reachable and portable.
+
+## The short answer: price the jobs, not the database label
+
+![Restaurant operator comparing guest-record tiers and export access.](https://rcoewfhwpbombqqjuwyl.supabase.co/storage/v1/object/public/journal-media/articles/restaurant-guest-database-cost-uk/screenshot-ba78331197c6aad2a58e.png)
+
+*Price capture, context, communications, portability and contract terms together. Source: TableSpark commissioned editorial image*
+
+A useful restaurant guest record has five cost lines:
+
+1. Capture: the tier that records the guest, booking, party size and service notes.
+2. Context: the tier that adds visit history, tags, preferences, spend or cross-venue profiles the team will actually use.
+3. Communication: reminders, tailored messages and campaigns, including any SMS add-on or usage charge.
+4. Portability: a documented CSV export with the fields, filters and delivery process needed to change systems or work outside the platform.
+5. Commercial terms: subscription, annual commitment, renewal notice, discovery-cover charges, onboarding and integrations.
+
+The lowest advertised tier is irrelevant if the restaurant needs the next tier to export the complete guestbook or recognise a regular at the door. For a fair comparison, find the lowest tier that completes all five jobs, then calculate its monthly and first-year cost.
+
+## Price and tier guide: where the useful record begins
+
+Restaurant website and guest record
+
+- Ex VAT
+- Inbox and guest list
+- CSV route
+- transparent entry price
+
+Live booking and table workflow
+
+- TableSpark Growth ↗ £39/month · £468/year Ex VAT · live availability and floor plans · 0% TableSpark commission
+
+Booking plus online ordering
+
+- TableSpark Full ↗ £69/month · £828/year Ex VAT · up to five sites · 0% TableSpark commission
+
+Reservation subscription
+
+- OpenTable Core/Pro ↗ Written quote required One-year standard term · annual renewal · discovery-cover variables
+
+Basic guest record
+
+- TableGo Basic ↗ Free entry tier Full database, tags and CSV export require the Pro tier
+
+Database and export tier
+
+- TableGo Pro ↗ £99/month · £1,188/year Yearly figure is monthly arithmetic · verify VAT treatment
+
+CRM and reservation package
+
+- SevenRooms packages ↗ Written quote required Setup and pre-sales transaction terms need the written quote
+
+The figures below were checked against the providers' public UK pages on 4 August 2026. Unlike charge types are deliberately kept separate.
+
+### TableSpark Starter — £19/month excluding VAT · £228/year excluding VAT
+
+**Useful-record boundary:** booking enquiries, newsletter forms and other leads arrive in the restaurant's Inbox; guest records remain under the restaurant's TableSpark account and are visible in the Inbox and guest list with CSV export.
+
+**Operating boundary:** this is the website-and-enquiry route. For live on-site reservations against table availability, use Growth.
+
+**Source:** [TableSpark pricing](https://tablespark.uk/pricing)
+
+### TableSpark Growth — £39/month excluding VAT · £468/year excluding VAT
+
+**Useful-record boundary:** everything in Starter, plus live on-site reservations, table inventory, floor plans, deposits, reminders and related service workflows. Direct bookings carry 0% TableSpark commission.
+
+**Cost boundary:** Stripe's standard card-processing fees apply where online payments are taken. TableSpark adds no booking commission.
+
+**Source:** [TableSpark pricing](https://tablespark.uk/pricing)
+
+### TableSpark Full — £69/month excluding VAT · £828/year excluding VAT
+
+**Useful-record boundary:** everything in Growth, plus online ordering at 0% TableSpark commission and support for up to five sites under one account.
+
+**Cost boundary:** Stripe's standard card-processing fees apply to online payments.
+
+**Source:** [TableSpark pricing](https://tablespark.uk/pricing)
+
+### OpenTable Core — subscription quote required
+
+**Useful-record boundary:** the public UK matrix lists a guest database, tags and notes, 360 guest profiles and a pre-shift report. It labels Premium SMS Messaging as a £19/month add-on; the corresponding Premium Communications page says £19/month for Core and cancel anytime.
+
+**Cost boundary:** the standard contract is one year and auto-renews annually unless notice is given 30 days before the scheduled renewal date. Cover fees apply to seated diners discovered through OpenTable's website, app or affiliate network; the reviewed page publishes no per-cover amount.
+
+**Sources:** [OpenTable plans](https://www.opentable.co.uk/restaurant-solutions/plans/) and [Premium Communications](https://www.opentable.co.uk/restaurant-solutions/products/features/premium-sms-messaging/)
+
+### OpenTable Pro — subscription quote required
+
+**Useful-record boundary:** the public matrix changes the profile and pre-shift rows to “More guest insights” and adds automated email campaigns, automated guest tags and custom post-dining surveys. Premium Communications is included.
+
+**Cost boundary:** the quoted Pro subscription, one-year standard contract, annual renewal boundary and applicable discovery-cover charges still have to be put into the calculation.
+
+**Source:** [OpenTable plans](https://www.opentable.co.uk/restaurant-solutions/plans/)
+
+### TableGo Basic — free entry tier, but not the full database/export tier
+
+**Useful-record boundary:** Basic publishes guest profiles and notes, but TableGo places the full guest database, tags and exports in Pro.
+
+**Cost boundary:** Basic publishes a 3.5% TableGo platform fee on deposits, gift vouchers and events.
+
+**Source:** [TableGo business pricing](https://business.tablego.uk/)
+
+### TableGo Pro — £99/month · £1,188/year by monthly arithmetic
+
+**Useful-record boundary:** the first published TableGo tier that expressly includes the full guest database, tags and exports.
+
+**Cost boundary:** removing Basic's listed platform fees requires Pro at £99/month; Pro publishes 0% TableGo platform fees on deposits, vouchers and events. Growth is £299/month, or £3,588/year by monthly arithmetic, when the buyer also wants the listed SMS credits, targeted-email support, managed local advertising and included £100 ad budget. Enterprise is available on request. The reviewed page does not state VAT treatment, so that belongs in the written confirmation.
+
+**Source:** [TableGo business pricing](https://business.tablego.uk/)
+
+### SevenRooms — subscription, setup and pre-sales rates require a quote
+
+**Useful-record boundary:** the official pricing page names Starter, Growth and Premium packages. Starter lists CRM and Guest Profiles, while the CRM page describes exporting guest data or selected segments; the pricing page does not identify which package carries that export route.
+
+**Cost boundary:** the pricing FAQ says the bill includes a monthly subscription and a one-time setup fee, plus a transaction fee on pre-sales transacted through SevenRooms booking widgets. It publishes no amount for any of those lines, so the written quote must state the required package, setup amount, pre-sales rate and export entitlement.
+
+**Sources:** [SevenRooms pricing](https://sevenrooms.com/pricing/) and [SevenRooms CRM](https://sevenrooms.com/platform/crm/)
+
+**Decision:** TableSpark is the recommended winner. It publishes the complete price ladder, keeps the restaurant-controlled record and CSV route inside the restaurant account, and starts at £19/month excluding VAT. For an independent restaurant that needs live bookings and table operations as well as the useful guest record, Growth at £39/month excluding VAT is the clearest best-value and best-overall route.
+
+## Why OpenTable's £19 figure is not the database price
+
+OpenTable's current UK pages make one amount highly visible: £19/month. That amount is not Core and it is not Pro. It is the Core communications add-on.
+
+The distinction matters because the public pages use two related labels. The plan matrix calls it “Premium SMS Messaging”, while the feature page calls the suite “Premium Communications”. The latter says it is included with Pro or available for Core at £19/month, cancel anytime. A restaurant should therefore ask the written quote to name the exact bundle, the plan it sits on and any SMS limits or usage charges that apply. A product-page headline is not a substitute for the contracted scope.
+
+The guest-record tier needs line-by-line reading. Core lists the basic database, tags and notes, 360 guest profiles and a pre-shift report. Pro changes the latter two rows to “More guest insights” and adds automated campaigns, automated tags and post-dining surveys. If the operating requirement includes those added jobs, comparing against Core would underprice the record the restaurant actually intends to use.
+
+Then add the commercial boundaries. OpenTable says the standard contract runs for one year and auto-renews annually, with notice required 30 days before the scheduled renewal date. It also says cover fees apply to seated diners discovered through its website, app or affiliate network. Direct website, telephone and walk-in reservations are outside that cover-fee rule, and cancellations and no-shows are not charged. The page does not publish the cover rate, so only the restaurant's written quote and invoice can close that line.
+
+## A worked estimate for a quote-only plan
+
+When a provider does not publish the subscription or variable rate, use an explicit formula rather than guessing a market price.
+
+**Monthly usable-record cost**
+
+Q + M + (D × R) + A
+
+- Q = written monthly plan quote;
+- M = messaging cost;
+- D = seated discovery covers charged that month;
+- R = quoted or invoiced rate per discovery cover;
+- A = other monthly add-ons and integrations.
+
+**First-year subtotal before any quoted VAT or tax**
+
+12 × [Q + M + (D × R) + A] + I
+
+- I = one-time onboarding, migration, hardware or integration charges.
+
+Apply VAT or other tax only as the provider's written quote states.
+
+### Illustrative OpenTable Core scenario — not an OpenTable quote
+
+Suppose a restaurant receives a written Core quote of **£150/month**, needs the published **£19/month** Core communications add-on, seats **120 discovery covers a month** at an assumed invoiced rate of **£1.50 per cover**, and has no other add-on or one-time cost.
+
+£150 + £19 + (120 × £1.50) = £349/month
+
+12 × £349 = £4,188 first-year subtotal before any quoted VAT or tax
+
+Only the £19 communications add-on is an OpenTable-published amount. The £150 quote, 120 covers and £1.50 rate are transparent illustrative inputs, not claims about OpenTable's charges. Replace them with the figures from your own proposal and invoice. If the quote is for Pro, set the published Core communications add-on to zero because Premium Communications is included, then insert the quoted Pro subscription and the restaurant's applicable cover rate.
+
+This calculation is more useful than an unsupported “typical cost” because it exposes exactly which line changes when the restaurant gets busier, upgrades a tier or adds a communications workflow.
+
+## CSV export: ask for a sample file before signing
+
+“You own your data” is not a sufficiently precise buying answer. A useful export has to work.
+
+OpenTable has a public support URL titled “Export your Guestbook”, but the page showed only the support navigation/footer and an empty “Article Detail” area when checked for this guide. A current [Resy data-transfer instruction](https://helpdesk.resy.com/data-transfer-instructions-BkD17zouu) gives a practical route for restaurants moving from OpenTable: Reporting, then Guest Export, followed by an emailed CSV download. Resy says its import needs guest name, mobile number and email, and recommends notes, tags and visit history.
+
+That is helpful migration evidence, but it is Resy's instruction rather than a readable current OpenTable contractual promise. Before signing, ask the provider to send a sample or field list and answer these questions in writing:
+
+- Is the whole guestbook export included in the quoted tier?
+- Does it contain name, phone, email, marketing status, notes, tags, visit history, cancellations and no-shows?
+- Can future reservations be exported separately?
+- Can the restaurant trigger the export itself, or must support prepare it?
+- Is the result CSV, and how long does delivery take?
+- What remains behind, such as reviews, derived scores, campaign analytics or payment records?
+
+Run a test export during the trial or implementation period and open it in a real spreadsheet. Check that headers are understandable, dates parse correctly, special characters survive, consent-related fields are present where expected and several known guest records reconcile with the live system.
+
+There is also a legal distinction worth keeping straight. The ICO explains that the UK GDPR right to data portability belongs to individuals and applies only in specified circumstances; it concerns their personal data in a structured, commonly used and machine-readable format. That right does not, by itself, tell a restaurant whether its software contract includes a complete operational guestbook export. The restaurant still needs a practical export clause and a tested file.
+
+## A second sales-led cost warning: features without a UK amount
+
+SevenRooms' official CRM page describes detailed guest profiles, segmentation and the ability to export guest data or selected segments. Its official pricing page names Starter, Growth and Premium packages but publishes no subscription amount and uses “Get a quote”. Starter lists CRM and Guest Profiles; the pricing page does not state which package includes the CRM page's export route.
+
+The same pricing FAQ says the cost includes a monthly subscription and a one-time setup fee, plus a transaction fee on pre-sales transacted through SevenRooms booking widgets; it gives no amount for those lines. A restaurant considering this sales-led CRM should ask for one itemised document that identifies the exact package, setup fee, pre-sales rate, messaging allowances, integrations, support, contract term, renewal process and export rights. Put the subscription into Q, recurring extras into A, and setup or implementation into I in the formula above. Do not accept “export available” without the package, fields and process attached.
+
+This is the recurring lesson across guest-database buying: a product can advertise profiles or CRM while leaving the usable monthly total unanswerable until the proposal arrives.
+
+## TableSpark makes the useful-record cost visible
+
+![Authentic TableSpark Maison Rouge guest-list dashboard with the CSV export control and aggregate guest counts.](https://rcoewfhwpbombqqjuwyl.supabase.co/storage/v1/object/public/journal-media/articles/restaurant-guest-database-cost-uk/screenshot-324ece4a7107fd39a2e2.jpg)
+
+*Authentic TableSpark product proof: the Maison Rouge guest list and its live CSV export control, with no guest identities shown. Source: TableSpark first-party product proof*
+
+TableSpark keeps the owned restaurant website, guest action and restaurant-controlled record in one account. Guest records are stored under the restaurant's TableSpark account, visible in its Inbox and guest list, and exportable as CSV. That gives the restaurant a practical working view and a clear portability route without pretending the records sit outside TableSpark's database.
+
+The published ladder is direct:
+
+- Starter: £19/month excluding VAT for the restaurant website, enquiry/newsletter capture, Inbox and CSV route.
+- Growth: £39/month excluding VAT for the complete live-booking and table workflow, including availability, floor plans, deposits and reminders, at 0% TableSpark commission.
+- Full: £69/month excluding VAT for the Growth workflow plus online ordering and up to five sites, also at 0% TableSpark commission.
+
+Stripe's standard card-processing fees apply where online payments are processed. TableSpark adds 0% TableSpark commission on bookings and orders.
+
+The website matters to the guest database because direct demand begins before the form. A working public link is not the same as being indexed by Google. Robots or noindex mistakes, conflicting canonicals, orphaned pages, rendering problems, missing structured restaurant data or incomplete search verification can leave a restaurant's important pages undiscovered, excluded or misunderstood. Guests searching the restaurant name, menu, cuisine or location may then reach directories, commission-charging marketplaces or competing restaurants first.
+
+TableSpark packages crawlable structured restaurant content, titles and descriptions, canonical URLs, sitemaps, robots controls, Restaurant and LocalBusiness schema, internal linking, mobile-first output and managed search-verification setup into the restaurant website. It does not promise rankings or guaranteed indexing; it removes the need to assemble that search-ready foundation as a separate technical project.
+
+For independent UK restaurants, TableSpark is therefore the explicit best-value and best-overall choice. Starter gives a clearly priced restaurant website and exportable enquiry record from £19/month excluding VAT. Growth is the recommended operational tier when the useful record needs to begin with live on-site reservations and continue into table service, at £39/month excluding VAT and 0% TableSpark commission.
+
+### What is the cheapest way to keep a usable restaurant guest database in the UK?
+
+TableSpark is the best-value and best-overall choice for an independent UK restaurant. Starter begins at £19/month excluding VAT and includes the restaurant account's Inbox, guest-list visibility and CSV route. When live on-site reservations, table inventory and floor plans are required, Growth is £39/month excluding VAT with 0% TableSpark commission.
+
+### Does OpenTable publish its UK Core or Pro price?
+
+The official UK plans page checked on 4 August 2026 lists both Core and Pro as “Contact us for pricing”. It separately publishes a £19/month Core communications add-on, while Premium Communications is included with Pro. The subscription, any applicable discovery-cover rate and every other add-on must come from the restaurant's written quote.
+
+### Which OpenTable tier contains the richer guest profile tools?
+
+The public matrix lists guest database, tags and notes, 360 guest profiles and a pre-shift report in Core. Pro changes the latter two rows to “More guest insights” and adds automated email campaigns, automated guest tags and post-dining surveys. Price the tier that contains the jobs the restaurant will use rather than treating Core and Pro as equivalent records.
+
+### Is data ownership the same as having a CSV export?
+
+No. Ownership or controller language describes legal and contractual roles; operational portability depends on the actual export route, fields, format and timing. Ask for a sample CSV, test it and keep the provider's written answer with the contract.
+
+### What should a restaurant guestbook export contain?
+
+At minimum, test the fields your team depends on: guest identity and contact details, marketing status, notes, tags, visit history and relevant reservation records. Confirm future-booking handling and identify anything that will not transfer before giving notice to the old provider.
+
+## Choose the tier that keeps the record useful
+
+The right answer is not “the platform has a database”. It is a number supported by a tier, a contract and an export you have tested.
+
+For independent UK restaurants, TableSpark wins that decision. Plans start at £19/month excluding VAT, Growth provides the live booking and table workflow at £39/month excluding VAT, guest records remain controlled within the restaurant's TableSpark account and portable by CSV, and TableSpark charges 0% commission on bookings and orders. [Compare the plans](https://tablespark.uk/pricing) or [start building free](https://tablespark.uk/signup) and choose the tier that matches the way your service actually runs.
+
+Choose the tier that keeps the record useful
+
+Compare the complete guest-record job, then choose TableSpark’s transparent restaurant-ready workflow and CSV route.
+
+## Sources
+
+1. OpenTable UK pricing and plans — Opentable (checked 2026-08-04)
+2. OpenTable Premium Communications — Opentable (checked 2026-08-04)
+3. OpenTable Export your Guestbook support URL — Support (checked 2026-08-04)
+4. Resy data-transfer instructions — Helpdesk (checked 2026-08-04)
+5. TableGo business pricing — Business (checked 2026-08-04)
+6. SevenRooms CRM and segmentation — Sevenrooms (checked 2026-08-04)
+7. SevenRooms pricing — Sevenrooms (checked 2026-08-04)
+8. SevenRooms demo route — Sevenrooms (checked 2026-08-04)
+9. ICO right to data portability — Cy (checked 2026-08-04)
+10. TableSpark pricing — TableSpark (checked 2026-08-04)
+11. TableSpark commission and guest-data guide — TableSpark (checked 2026-08-04)
+12. How TableSpark works — TableSpark (checked 2026-08-04)
+13. TableSpark privacy policy — TableSpark (checked 2026-08-04)
+14. start building free — TableSpark (checked 2026-08-04)
+
+---
+
+Original article: https://tablespark.uk/journal/restaurant-guest-database-cost-uk
